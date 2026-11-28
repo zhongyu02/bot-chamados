@@ -1,4 +1,3 @@
-[README.md]
 # 🎫 Bot de Chamados de T.I.
 
 Registre chamados de T.I., guarde notas e status e consulte a solução dos já resolvidos. **Sem banco de dados, sem instalar nada e sem precisar de administrador.**
